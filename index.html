@@ -2,6 +2,7 @@
 <html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Lernpfad planen · Formular für AIS.Chat</title>
 <style>
 *{box-sizing:border-box}html{color:#193331;background:#f2f6f5;font:100%/1.55 "Source Sans 3",system-ui,sans-serif}body{margin:0}main{max-width:53rem;margin:auto;padding:2.5rem 1rem 5rem}header{border-top:5px solid #087063;padding:1.6rem 0 1rem}h1{font:600 clamp(2.2rem,7vw,3.8rem)/1.1 Georgia,serif;letter-spacing:-.04em;margin:.4rem 0 1rem}header p{max-width:43rem}h2,summary{font-size:1.17rem}h2{margin:0 0 .4rem}section,details{background:#fff;border:1px solid #becfc9;border-radius:.8rem;margin:.75rem 0;padding:1.2rem 1.4rem}summary{cursor:pointer;font-weight:650}label{display:block;font-weight:600;margin-top:.85rem}input,select,textarea,button{font:inherit}input,select,textarea{width:100%;margin-top:.25rem;padding:.63rem;border:1px solid #708a83;border-radius:.35rem;background:#fff;color:#193331}textarea{resize:vertical;min-height:5rem}input[type=file]{padding:.45rem}.pair{display:grid;grid-template-columns:1fr 1fr;gap:0 1rem}.hint{color:#49645d;margin:.2rem 0 .65rem}button{background:#086458;color:white;border:0;border-radius:.4rem;padding:.7rem 1.1rem;font-weight:650;cursor:pointer}button:disabled{opacity:.6}:focus-visible{outline:3px solid #b05007;outline-offset:3px}aside{border-left:3px solid #76a79a;padding-left:.8rem}#result{border-top:4px solid #087063}#copytext{min-height:13rem}#filemsg,#copystatus{margin:.5rem 0}small{font-size:.9rem;font-weight:400}button:hover{background:#064d44}[hidden]{display:none!important}@media(max-width:35rem){main{padding-top:1rem}.pair{display:block}section,details{padding:1rem}}
+.form-credits{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.8rem 2rem;border-top:1px solid #becfc9;margin-top:1.75rem;padding-top:.85rem;font-size:.84rem;color:#48615b}.form-credits p{margin:0}.form-credits a{color:#155e54}
 </style></head><body><main><header><h1>Lernpfad planen</h1><p><strong>Kurzanleitung:</strong> Für einen ersten Entwurf genügen vier Basisangaben. Ergänzen Sie bei Bedarf, was für Ihren Unterricht wichtig ist. Am Ende kopieren Sie den Auftrag in Ihren Lernpfadassistenten in AIS.Chat.</p></header>
 <noscript>Aktivieren Sie JavaScript oder schreiben Sie Schulart, Klassenstufe bzw. Ausbildungsjahr, Fach bzw. Lernfeld und Thema direkt in AIS.Chat.</noscript>
 <form id="planner">
@@ -36,6 +37,10 @@
 <button type="button" id="clear" aria-controls="copytext" disabled>Feld leeren</button>
 <p id="validation" role="status"></p></form>
 <section id="result"><h2>Ihr Auftrag für AIS.Chat</h2><p>Fügen Sie den Auftrag in den Chat des Lernpfadassistenten ein. Dort erhalten Sie zuerst eine Planungsübersicht.</p><label for="copytext">Vorschau</label><textarea id="copytext" placeholder="Hier erscheint Ihr erstellter Auftrag." readonly></textarea><button type="button" id="copy" disabled>Auftrag für AIS.Chat kopieren</button><p id="copystatus" role="status"></p></section>
+<footer class="form-credits" aria-label="Herausgeber und Lizenz">
+<p><strong>Herausgeber:</strong><br>Landesamt für Schule und Bildung<br>Reichenhainer Straße 29 a<br>09126 Chemnitz<br><a href="https://www.lasub.smk.sachsen.de/">www.lasub.smk.sachsen.de</a></p>
+<p><strong>Lizenz:</strong><br><a rel="license" href="https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">CC BY-NC-SA 4.0 Int.</a></p>
+</footer>
 </main>
 <script id="ZIPLIB">/*!
 
